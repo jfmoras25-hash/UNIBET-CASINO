@@ -1,4 +1,4 @@
-# UNIBET · Feria EXIS
+# UNIBET · EXIS
 
 UNIBET es un casino virtual de escritorio con fichas simuladas. El proyecto académico se presenta en la feria EXIS y aplica programación orientada a objetos para separar la interfaz, las mesas de juego, los perfiles y los servicios de audio.
 
