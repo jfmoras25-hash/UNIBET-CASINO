@@ -1,0 +1,5 @@
+Pillow==13.0.0
+pyttsx3==2.99
+python-vlc==3.0.21203
+comtypes==1.5.0; sys_platform == "win32"
+pywin32==312; sys_platform == "win32"

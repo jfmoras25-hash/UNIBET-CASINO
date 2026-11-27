@@ -1,0 +1,175 @@
+"""Paleta, medidas de interfaz, rutas y reglas de UNIBET."""
+
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent
+DATOS = RAIZ / "datos"
+JUGADORES = DATOS / "jugador.json"
+RANKING = DATOS / "ranking.json"
+ASSETS = RAIZ / "assets"
+IMAGENES = ASSETS / "imagenes"
+IMAGENES_LUNA = IMAGENES / "luna"
+IMAGENES_SIMBOLOS = IMAGENES / "simbolos"
+IMAGENES_CARTAS = IMAGENES / "cartas"
+AUDIO = ASSETS / "audio"
+SONIDOS = AUDIO / "efectos"
+MUSICA = AUDIO / "musica"
+UMBRAL_MUSICA_SALDO_BAJO = 50  # Se activa al bajar de este valor.
+PREMIO_NETO_MUSICA_VICTORIA = 250
+
+FONDO = "#071b17"
+PRINCIPAL = "#46ddbd"
+CLARO = "#a8f5df"
+BLANCO = "#f7f1e3"
+ACENTO = "#f5d78a"
+ACENTO_HOVER = "#d8b25e"
+TINTA = "#081311"
+PANEL = "#102c25"
+PANEL_HOVER = "#1b4035"
+BORDE = "#376052"
+SUAVE = "#b6d3c9"
+ORO = "#d6b45a"
+ORO_CLARO = "#fff0b0"
+ORO_CENTRO = "#d6a83f"
+BRONCE = "#70451e"
+ROJO = "#b3263c"
+NEGRO = "#191f22"
+VERDE = "#168c45"
+LIMON = "#ffe36e"
+DIAMANTE = "#70d9ff"
+CEREZA = "#dc2849"
+
+FUENTE = "Georgia"
+TITULO = (FUENTE, 36, "bold")
+MARCA = (FUENTE, 48, "bold")
+SUBTITULO = (FUENTE, 20, "bold")
+BOTON = (FUENTE, 12, "bold")
+TEXTO = (FUENTE, 12)
+MENOR = (FUENTE, 10)
+UI = ("Segoe UI", 10)
+UI_FUERTE = ("Segoe UI", 10, "bold")
+NUMEROS_UI = ("Segoe UI", 11, "bold")
+TARJETA_TITULO = (FUENTE, 22, "bold")
+SIMBOLO = (FUENTE, 27, "bold")
+CARTA_TEXTO = (FUENTE, 12, "bold")
+
+VENTANA = (1160, 760)
+MINIMO = (740, 540)
+MARGEN = 24
+ESPACIO = 12
+PEQUENO = 6
+BOTON_ANCHO = 18
+ENTRADA_ANCHO = 24
+LUNA_ANCHO = 265
+LUNA_TAMANO = (250, 380)
+LUNA_MENU = (296, 435)
+TARJETA_MENU = (294, 184)
+SALON_ANCHO_COMPACTO = 1040
+TARJETA_DETALLE = ("Segoe UI", 11)
+RUEDA_MINIMA = 390
+RUEDA_MAXIMA = 660
+RULETA_ANCHO_COMPACTO = 1000
+RULETA_ANCHO_TABLERO_LATERAL = 1000
+RULETA_ANCHO_LUNA_LATERAL = 1450
+RULETA_RESUMEN_ANCHO = 205
+RULETA_FILA_ALTURA = 34
+RULETA_BRILLO_BOLA = "#ffffff"
+FICHAS_RULETA = (10, 25, 50, 100, 500)
+FICHA_MINIMA = min(FICHAS_RULETA)
+RULETA_SEGMENTOS = 37
+SIMBOLO_LADO = 90
+RODILLO = 124
+MAQUINA = (416, 172)
+CONFETI = 40
+MESA_TAMANO = (620, 340)
+CARTA = (91, 119)
+CARTA_PASO = 57
+CAMPO_TAMANO = (550, 256)
+PORTERIA = (74, 29, 476, 170)
+BALON_INICIO = (275, 223)
+BALON_RADIO = 11
+ZONAS = {
+    "Arriba izq.": (123, 68), "Arriba centro": (275, 68),
+    "Arriba der.": (427, 68), "Abajo izq.": (123, 130),
+    "Abajo centro": (275, 130), "Abajo der.": (427, 130),
+}
+RANKING_FILAS = 15
+RANKING_COLUMNAS = (85, 390, 190)
+ALTURA_FILA = 31
+VELOCIDAD_VOZ = 155
+
+FICHAS_INICIALES = 1000
+APUESTAS = (50, 100, 250, 500)
+BONO_DIARIO = 250
+BONO_RESCATE = 300
+LIMITE_RESCATES = 1
+PREMIO_RESCATE = 100
+NOMBRE_MAXIMO = 24
+MAX_HISTORIAL = 10
+NUMEROS_ROJOS = frozenset({1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36})
+NUMEROS_RULETA = (
+    0, 32, 15, 19, 4, 21, 2, 25, 17, 34, 6, 27, 13, 36, 11, 30, 8, 23,
+    10, 5, 24, 16, 33, 1, 20, 14, 31, 9, 22, 18, 29, 7, 28, 12, 35, 3, 26,
+)
+SIMBOLOS = ("cereza", "limón", "campana", "estrella", "diamante", "siete")
+ARCHIVOS_SIMBOLOS = ("cereza", "limon", "campana", "estrella", "diamante", "siete")
+TIROS = 5
+PAGOS_PENALES = (0, 0, 0, 2, 3, 5)
+ATAJADA_ESQUINA = 0.44
+ATAJADA_CENTRO = 0.48
+ATAJADA_REPETICION = 0.05
+ATAJADA_IMPRECISA = 0.025
+FALLO_ESQUINA_ALTA = 0.02
+FALLO_OTRAS_ZONAS = 0.01
+FALLO_IMPRECISO = 0.025
+REGLA_BANCA = 17
+PASOS_RULETA = 100
+MS_RULETA = 19
+VUELTAS_RULETA = 3
+MS_RODILLO = 17
+DURACIONES_RODILLO = (850, 1250, 1650)
+MS_BANCA = 375
+MS_CARTA = 17
+PASOS_CARTA = 11
+PAUSA_CARTA = 68
+PASOS_BALON = 25
+MS_BALON = 18
+FOTOGRAMAS_CONFETI = 36
+MS_CONFETI = 24
+MS_RESCATE = 1700
+SEGUNDOS_VOZ = 0.012
+SEGUNDOS_AGRUPAR_DIALOGOS = 0.015
+MS_BUFFER_SAPI = 200
+MS_SONDEO_AUDIO = 80
+FACTOR_MUSICA_CON_VOZ = 0.30
+VOLUMEN_VOZ_INICIAL = 100
+VOLUMEN_MUSICA_INICIAL = 49
+MS_CIERRE_VOZ = 25
+ESPERAS_CIERRE_VOZ = 48
+
+FRASES_LUNA = {
+    "saludo": ("¡Qué bueno verte!", "¡Qué gusto tenerte en mi mesa!", "Bueno, vamos a jugar."),
+    "feliz": ("¡Bien jugado!", "¡Eso estuvo buenísimo!", "¡Qué buena jugada!"),
+    "triste": ("Uy, esta se nos fue.", "Esta vez no se dio.", "Bueno, así es el juego."),
+    "neutral": ("Bueno, veamos.", "La mesa está lista.", "Listo."),
+}
+
+# Geometría de los lienzos y de sus elementos.
+GROSOR_LINEA = 1
+GROSOR_FINO = 2
+GROSOR_BORDE = 3
+RANURA_MARGEN = 19
+MS_CAMBIO_SIMBOLO = 102
+VELOCIDAD_CONFETI = (3, 8)
+COLORES_CONFETI = (ORO, ACENTO, CLARO, BLANCO)
+MESA_FILAS = (15, 179)
+MESA_MARGEN_CARTA = 31
+PALOS = ("♥", "♦", "♣", "♠")
+NOMBRES_PALOS = dict(zip(PALOS, ("corazones", "diamantes", "treboles", "picas")))
+VALORES_CARTAS = {"A": 11, **{str(n): n for n in range(2, 11)}, "J": 10, "Q": 10, "K": 10}
+RED_PASO = 16
+DIANA_RADIO = 17
+PORTERO_INICIO = (275, 108)
+PORTERO_CUERPO = (-27, -10, 27, 17)
+PORTERO_CABEZA = 8
+BALON_ARCO = 31
